@@ -1,0 +1,3 @@
+Creative Bioarray provides the most comprehensive list of [FISH probes](https://www.creative-bioarray.com/products/probe-list-8.htm) for rapid identification of a wide range of chromosomal aberrations across the genome.
+
+Our CABRTM probes target relevant regions for a wide range of applications such as detection of gene amplification, deletion, translocation and chromosomal aneuploidies associated with tumor and genetic disease profiling; this makes molecular diagnostic technology important for clinical diagnosis and pharmaceutical industry.
